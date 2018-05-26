@@ -4,13 +4,13 @@
 ├- /compiler
 │    ├- /lexer
 |    |     lexer.cpp
-|    |     lexer.hpp
 |    ├- /parser
-|    └- /parser
+|    └- /compiler
 ├- /interpreter
 │    └- /vm
-└- /headers
-      ???.hpp
+└- /include
+      lexer.hpp
+      ...
 ```
 
 Here is the directory structure we have been considering.

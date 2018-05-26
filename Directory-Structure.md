@@ -1,5 +1,5 @@
 ```
-src
+/src
 │  main.cpp
 ├- /compiler
 │    ├- /lexer

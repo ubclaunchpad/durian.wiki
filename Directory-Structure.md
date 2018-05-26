@@ -1,4 +1,17 @@
-![](https://rwblickhan.org/durian-dir-struc.jpg)
+```
+src
+│  main.cpp
+├- /compiler
+│    ├- /lexer
+|    |     lexer.cpp
+|    |     lexer.hpp
+|    ├- /parser
+|    └- /parser
+├- /interpreter
+│    └- /vm
+└- /headers
+      ???.hpp
+```
 
 Here is the directory structure we have been considering.
 In particular we want to put all headers into a single `/include` directory,

@@ -5,3 +5,23 @@ The following is coding style decisions we have made:
 * Use `m_` prefix for member/instance variable names and `p_` prefix for pointer names.
 * Use C++-style casts (e.g. `static_cast`, `dynamic_cast`) instead of C-style casts, except when casting only primitives, in which case C-style casts are allowed.
 * Use `nullptr` instead of `NULL`.
+
+
+`#include` Order Structure:
+- Directly related header file first
+- Empty Line
+- Project header files alphabetically
+- Empty Line
+- Standard header files alphabetically
+
+`#include` Order Structure Example (`VM.cpp`):
+```
+#include <VM.h>
+
+#include <DurianObject.h>
+#include <opcode.h>
+
+```
+
+
+

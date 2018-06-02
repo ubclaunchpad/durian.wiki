@@ -42,3 +42,10 @@ Keywords:
 * `let`
 * `next`
 * `break`
+
+Things in Consideration:
+
+* Namespacing
+  * `ovule "./myLib.dur"`
+  * `myLib::MyFunction(...)`
+* Optional Params

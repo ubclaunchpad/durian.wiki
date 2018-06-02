@@ -18,9 +18,12 @@ The following is coding style decisions we have made:
 ```
 #include <VM.h>
 
+#include <debug.h>
 #include <DurianObject.h>
 #include <opcode.h>
 
+#include <cstdlib>
+#include <iostream>
 ```
 
 

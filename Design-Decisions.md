@@ -1,5 +1,7 @@
 Compiled below are language design decisions we have made concerning the MVP:
 
+## Core Design
+
 * Typing: dynamic. We'll have at least integers, floating-point (doubles), strings, and booleans.
 * Evaluation: eager.
 * Print: we'll include keywords like `print x`, `err x`, and `scan x`. Down the line we may also introduce functions for similar purposes.
@@ -15,22 +17,19 @@ Compiled below are language design decisions we have made concerning the MVP:
 * Ranges: Not included in MVP. We settled on `..` and `...` (inclusive vs exclusive) for the syntax.
 * Booleans: `false` is falsy, and `nil`/`null` will be falsy as well, and everything else is truthy.
 
-Operators:
+## Expressions & Operators:
 
-* `+` for number addition (coercing between integers and doubles as appropriate).
-* `-` for number subtraction ( '' ).
-* `*` for number multiplication ( '' ).
-* `/` for number division (always producing a double).
-* Unary `+` for coercing to a number (or type error).
-* Unary `-` for coercing to a number (or type error) and negating.
-* `and` for logical and (short-circuiting).
-* `or` for logical or (short-circuiting).
-* `!` for logical negation.
-* `&` for stringifying and concatenating.
-* Unary `&` for stringifying.
-* `<`, `>`, `<=`, `<=`, `>=`, `==`, and `!=` for comparison. For MVP the first four will only operate on numbers and the last two will work in the "obvious" way.
+* Grouping `(...)` and literals: precedence 1
+* Unary operators: precedence 2, right associative. `+` coerces to a number, `-` coerces to a number and negates, `&` coerces to a string, `!` negates.
+* `*`, `/`: precedence 3, left associative. Coerce between integers and floats as appropriate; division always produces a float.
+* Binary `+`, `-`: precedence 4, left associative. Coerce between integers and floats as appropriate.
+* Binary `&`: precedence 5, left associative. Coerces arguments to a string and concatenates.
+* `>`, `<`, `>=`, and `<=`: precedence 6, left associative. Operate in the "obvious" way, numbers only.
+* `==`, `!=`: precedence 7, left associative. Operate in the "obvious" way.
+* `and`: precedence 8, left associative.
+* `or`: precedence 9, left associative.
 
-Keywords: 
+## Keywords: 
 
 * `if`
 * `else`
@@ -43,7 +42,7 @@ Keywords:
 * `next`
 * `break`
 
-Things in Consideration:
+## Other Things in Consideration:
 
 * Namespacing
   * `ovule "./myLib.dur"`

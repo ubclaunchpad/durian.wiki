@@ -21,7 +21,7 @@
     * Pop parameters.
     * Push return value to the top of the stack.
 
-# Bytecode File Format
+## Bytecode File Format
 
 * Metadata:
   * Magic number (consider versioning?)
